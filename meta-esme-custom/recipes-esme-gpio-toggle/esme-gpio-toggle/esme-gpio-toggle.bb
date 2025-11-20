@@ -24,6 +24,8 @@ INITSCRIPT_PACKAGES = "${PN}"
 INITSCRIPT_NAME = "esme-gpio26-toggle"
 INITSCRIPT_PARAMS = "start 99 5 2 . stop 20 0 1 6 ."
 
+S = "${WORKDIR}/git/"
+
 # NOTE: this is a Makefile-only piece of software, so we cannot generate much of the
 # recipe automatically - you will need to examine the Makefile yourself and ensure
 # that the appropriate arguments are passed in.
